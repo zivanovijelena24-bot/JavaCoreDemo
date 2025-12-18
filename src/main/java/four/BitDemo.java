@@ -1,0 +1,13 @@
+package four;
+
+public class BitDemo {
+    static void main(String[] args) {
+        // 00000....11 -> 0b00100
+        //                0b01000
+        //                0b00010
+        int number = 4;
+        number = number>>2;
+        System.out.println(number);
+
+    }
+}
